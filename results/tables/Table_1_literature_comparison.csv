@@ -1,0 +1,12 @@
+Study,Asset or domain,Twin or learning scope,Core method,Decision output,Remaining gap addressed here
+Tao et al. (2018),complex equipment (wind turbine),single asset,five-dimension twin model with data fusion,PHM framework,no fleet learning or site shift
+Aivaliotis et al. (2019),manufacturing equipment (industrial robot),single asset,physics-based simulation model,RUL for predictive maintenance,no cross-machine knowledge reuse
+Luo et al. (2020),CNC machine tool,single machine,hybrid model-based and data-driven twin,predictive maintenance timing,no multi-plant validation
+Wang et al. (2019),rotating machinery (rotor),single asset,model updating and simulation,fault diagnosis,no maintenance or energy outcomes
+Xu et al. (2019),production line,virtual-to-physical transfer,deep transfer learning assisted by a twin,fault diagnosis,no fleet of physical sites
+Xia et al. (2021),machinery,virtual-to-physical transfer,twin-assisted deep transfer learning,fault diagnosis,no closed-loop policy
+Zhang et al. (2021),machinery (bearings),several clients,"federated learning, dynamic validation",fault diagnosis,no machine states or maintenance log
+Chen et al. (2022),bearings,several clients,"federated transfer learning, weighted averaging",fault diagnosis,"no prognosis, optimisation or cost"
+Sun et al. (2021),IIoT edge networks,twin-enabled network,adaptive federated learning,aggregation and resource decisions,no machine-health decisions
+Ansari et al. (2019),cyber-physical production systems,plant level,prescriptive maintenance model,maintenance recommendations,no multi-site quantitative test
+This study,"128 CNC spindle units, 8 plants","one logical twin, 128 machine states","baseline-referenced states, pooled and federated learning, surrogates","diagnosis, RUL, set-points, work orders, shared library",–

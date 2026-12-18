@@ -1,0 +1,6 @@
+Model,Twin scope,Training data,Learner,Raw data leave plant?,Purpose of comparison
+A: Independent twins,one per machine,"target machine, first 120 d, raw and filtered","random forest, 100 trees",no,isolated machine-level twin
+B: Fleet thresholds,fleet rules,training plants,four indicator thresholds,summaries only,transparent rule-based monitoring
+C: Centralised pooled,one fleet model,"training plants, raw and filtered sensors + context",gradient boosting,yes,pooled learning without machine states
+D: Federated (FedAvg),one fleet model,"training plants, raw and filtered sensors + context","MLP (48, 24), 20 rounds",no (weights only),privacy-preserving collaboration
+E: GCDT (proposed),one logical twin + machine states,"training plants, states $\mathbf{z}_i$ (Eqs. 2–3)",gradient boosting (ablation: FedAvg MLP),states only (or weights),shared learning with individual states

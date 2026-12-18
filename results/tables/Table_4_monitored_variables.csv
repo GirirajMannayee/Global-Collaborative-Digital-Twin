@@ -1,0 +1,11 @@
+Variable,Symbol,Unit,Group,0.5–99.5 % range in data,Main physical association
+Vibration velocity RMS,$x_{\mathrm{vib}}$,mm/s,sensor,1.1–5.4,"bearing wear, misalignment"
+Spindle temperature rise,$x_{\Delta T}$,°C,sensor,6.6–30.3,"cooling fouling, bearing friction"
+Alignment error,$x_{\mathrm{al}}$,µm,sensor,1.6–26.7,"misalignment, shocks"
+Spindle power,$x_{P}$,kW,sensor,6.5–15.7,"load, lubrication loss"
+Acoustic emission index,$x_{\mathrm{ae}}$,dB,sensor,63.2–77.3,"bearing wear, lubrication loss"
+Lubrication-flow index,$x_{\mathrm{lb}}$,–,sensor,0.59–1.05,lubrication system
+"Load, speed, feed factors","$L, s, f$",–,context,0.37–1.06,"duty cycle, set-points"
+"Ambient, humidity, coolant","$T, RH, c$","°C, %, °C",context,"−3.0–34.7, 44–90, 17.1–24.9","climate, cooling"
+Age,$A$,years,context,1.6–17.3,machine vintage
+"Parts, defect rate, energy","$Q, R, E$","parts/d, –, kWh/d",production,"135–302, 0.003–0.027, 88–333","throughput, quality, energy"

@@ -1,0 +1,9 @@
+Plant,Location,Mean ambient (°C) / seasonal amplitude,Mean load factor / shifts per day,Machine age range (years) / dust index,Vibration / temperature offset
+P1,Location 1,29.5 / 3.5,0.86 / 3,2–9 / 0.45,+0.45 mm/s / +1.5 °C
+P2,Location 2,10.5 / 8.5,0.66 / 2,1–7 / 0.10,0.00 mm/s / 0.0 °C
+P3,Location 3,10.0 / 12.0,0.72 / 2,4–14 / 0.20,+0.25 mm/s / −1.0 °C
+P4,Location 4,23.0 / 6.0,0.91 / 3,1–6 / 0.30,+0.35 mm/s / +2.5 °C
+P5,Location 5,19.5 / 3.5,0.60 / 2,3–12 / 0.25,+0.15 mm/s / +0.5 °C
+P6,Location 6,16.0 / 9.5,0.76 / 2,2–10 / 0.10,−0.10 mm/s / −0.5 °C
+P7,Location 7,22.5 / 7.0,0.81 / 3,3–13 / 0.55,+0.55 mm/s / +2.0 °C
+P8,Location 8,16.0 / 5.0,0.56 / 2,5–16 / 0.60,+0.30 mm/s / +1.0 °C

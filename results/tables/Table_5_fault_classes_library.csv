@@ -1,0 +1,6 @@
+Class,Component index,Dominant signatures,Typical root causes,Library action,Share of machine-days (%)
+Healthy,all $W_k<0.6$,stable states near baseline,–,none,65.4
+Bearing wear,$W_b$,"vibration ↑, acoustic ↑, temperature ↑","high load and speed, dust, poor lubrication","replace bearing set, re-preload, run-in",9.7
+Thermal/cooling,$W_t$,temperature rise ↑,"chiller fouling, hot humid climate, low coolant set-point","flush coolant circuit, clean heat exchanger",7.7
+Misalignment,$W_a$,"alignment error ↑, vibration ↑, defects ↑","collisions, fixture shocks, drift","laser re-alignment, check mounts",5.6
+Lubrication/energy,$W_e$,"lubrication flow ↓, power ↑, acoustic ↑","dust ingress, oil ageing, clogged lines","replace oil, clean lines, check pump",11.8

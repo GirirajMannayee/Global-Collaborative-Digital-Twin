@@ -1,0 +1,18 @@
+Group,Parameter,Symbol,Value,Unit,Basis
+Fleet,Plants × machines per plant,–,8 × 16,–,study design
+Fleet,Simulated horizon; replicates,–,730; 3,days; –,study design
+Degradation,Gamma shape; warning / failure level,$\kappa$; –,2; 0.6 / 1.0,–; –,"assumed, gamma-process form (2009)"
+Degradation,Corrective downtime; repair reset,–,48; 0.02–0.10,h; –,assumed
+States,Baseline window,$B$,30,days,sensitivity tested 5–60
+Diagnosis,Local history for independent twins,$T_0$,120,days,assumed
+Diagnosis,"Gradient boosting: iterations, learning rate, leaves",–,"250, 0.08, 31",–,"tuned once, fixed"
+Diagnosis,"FedAvg MLP: layers, rounds, batch",–,"(48, 24), 20, 256",–,fixed
+States,Filter span; trend lag,–; $L$,7; 14,days,Eq. (3)
+Prognosis,RUL cap; train/test split,$H$; –,120; day 450,days, (2018)
+Optimisation,"Candidate set-points; bounds $s$, $f$, $c$",–,"3000; 0.75–1.10, 0.75–1.12, 16–26 °C",–,assumed
+Policy,"Trigger: probability, persistence, cooldown",–,"0.5, 2 d, 7 d","–, d, d",assumed
+Policy,Push threshold; pull delay,–,0.8; next shift,–; –,assumed
+Cost,Failure repair; planned work order,–,9000; 1800,USD,assumed
+Cost,Downtime; energy price,–,350; 0.12,USD/h; USD/kWh,assumed
+Knowledge,Reuse threshold; context width,$T^{*}$; $\sigma$,0.25; 1.5,–; –,assumed
+Knowledge,Resolution time new / reused (median),–,16 / 3.5,h,assumed
