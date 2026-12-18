@@ -1,0 +1,37 @@
+import os, sys
+_here = os.path.dirname(os.path.abspath(__file__))
+ROOT = _here
+while not os.path.isdir(os.path.join(ROOT, "src", "gcdt")):
+    ROOT = os.path.dirname(ROOT)
+sys.path.insert(0, os.path.join(ROOT, "src"))
+RESULTS = os.path.join(ROOT, "results"); os.makedirs(RESULTS, exist_ok=True); os.chdir(RESULTS)
+os.environ.setdefault("CS_WORKDIR", RESULTS)
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+QUICK = os.environ.get("GCDT_QUICK", "0") == "1"   # smoke-test mode: fewer seeds/folds (do not use for the paper)
+import os, numpy as np, pandas as pd
+from gcdt.figstyle import *; origin_style()
+S=pd.read_csv("sensitivity_shift_window.csv"); N=pd.read_csv("sensitivity_noise.csv")
+fig=plt.figure(figsize=(7.4,3.3)); gs=fig.add_gridspec(1,3,width_ratios=[1.15,1,1],wspace=0.75)
+ax=fig.add_subplot(gs[0])
+pv=S.pivot(index="shift",columns="B",values="f1_E")
+im=ax.imshow(pv.values,cmap="viridis",aspect="auto",origin="lower")
+for i in range(pv.shape[0]):
+    for j in range(pv.shape[1]):
+        v=pv.values[i,j]; ax.text(j,i,f"{v:.2f}",ha="center",va="center",fontsize=6.5,color="white" if v<pv.values.mean() else "black")
+ax.set_xticks(range(pv.shape[1])); ax.set_xticklabels(pv.columns); ax.set_yticks(range(pv.shape[0])); ax.set_yticklabels([f"{x:g}" for x in pv.index]); ax.minorticks_off(); ax.tick_params(top=False,right=False)
+ax.set_xlabel("Baseline window $B$ (days)"); ax.set_ylabel("Site-shift multiplier (–)"); ax.set_title("GCDT macro-F1")
+cb=fig.colorbar(im,ax=ax,pad=0.03,shrink=0.9); cb.set_label("Macro-F1")
+panel_letter(ax,"a",dx=-0.35)
+ax=fig.add_subplot(gs[1]); s30=S[S.B==30].sort_values("shift")
+ax.plot(s30["shift"],s30.f1_C,color=MODEL_COL["C"],marker="o",mec="black",mew=0.5,lw=1.5,label="C: pooled raw")
+ax.plot(s30["shift"],s30.f1_E,color=MODEL_COL["E"],marker="*",ms=9,mec="black",mew=0.5,lw=1.5,label="E: GCDT")
+ax.set_xlabel("Site-shift multiplier (–)"); ax.set_ylabel("Macro-F1 (P2, P4, P8)"); ax.set_title("Robustness to site shift"); ax.legend(fontsize=6.5,loc="lower left"); ax.margins(y=0.15)
+panel_letter(ax,"b",dx=-0.3)
+ax=fig.add_subplot(gs[2]); n=N.sort_values("noise")
+ax.plot(n.noise,n.f1_C,color=MODEL_COL["C"],marker="o",mec="black",mew=0.5,lw=1.5,label="C: pooled raw")
+ax.plot(n.noise,n.f1_E,color=MODEL_COL["E"],marker="*",ms=9,mec="black",mew=0.5,lw=1.5,label="E: GCDT")
+ax.set_xscale("log",base=2); ax.set_xticks([0.5,1,2,4]); ax.set_xticklabels(["0.5","1","2","4"]); ax.minorticks_off(); ax.tick_params(axis="x",which="minor",bottom=False,top=False)
+ax.set_xlabel("Sensor-noise multiplier (–)"); ax.set_ylabel("Macro-F1 (P2, P4, P8)"); ax.set_title("Robustness to sensor noise"); ax.legend(fontsize=6.5,loc="lower left"); ax.margins(y=0.15)
+panel_letter(ax,"c",dx=-0.3)
+print(save(fig,"Figure_18_sensitivity_analysis"))
+print(pv.round(3).to_string()); print(s30[["shift","f1_C","f1_E"]].round(3).to_string()); print(n.round(3).to_string())

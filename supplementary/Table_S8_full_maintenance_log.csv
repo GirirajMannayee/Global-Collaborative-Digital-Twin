@@ -1,0 +1,503 @@
+wo_id,wo_day,detect_day,mi,machine,plant,diagnosis,confidence,channel,priority,action,true_index,verified,worst_component,worst_index
+WO-2700001,3,1,120,P8-M09,P8,Thermal/cooling,0.747,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.211,False,Thermal/cooling,0.211
+WO-2700002,53,52,48,P4-M01,P4,Misalignment,0.994,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.688,True,Misalignment,0.688
+WO-2700003,58,57,63,P4-M16,P4,Misalignment,0.919,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.54,True,Misalignment,0.54
+WO-2700004,96,95,30,P2-M15,P2,Misalignment,0.96,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.677,True,Misalignment,0.677
+WO-2700005,102,101,28,P2-M13,P2,Misalignment,0.826,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.512,True,Misalignment,0.512
+WO-2700006,111,110,55,P4-M08,P4,Misalignment,0.915,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.567,True,Misalignment,0.567
+WO-2700007,136,135,16,P2-M01,P2,Misalignment,0.999,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.702,True,Misalignment,0.702
+WO-2700008,138,137,119,P8-M08,P8,Misalignment,0.967,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.56,True,Misalignment,0.56
+WO-2700009,143,142,2,P1-M03,P1,Bearing wear,0.917,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.552,True,Bearing wear,0.552
+WO-2700010,149,147,97,P7-M02,P7,Bearing wear,0.663,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.654,True,Bearing wear,0.654
+WO-2700011,152,150,4,P1-M05,P1,Thermal/cooling,0.513,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.652,True,Thermal/cooling,0.652
+WO-2700012,152,151,15,P1-M16,P1,Thermal/cooling,0.986,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.59,True,Thermal/cooling,0.59
+WO-2700013,153,151,12,P1-M13,P1,Misalignment,0.733,pull,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.749,True,Misalignment,0.749
+WO-2700014,158,157,14,P1-M15,P1,Bearing wear,0.983,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.591,True,Bearing wear,0.591
+WO-2700015,166,165,13,P1-M14,P1,Bearing wear,0.9,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.61,True,Bearing wear,0.61
+WO-2700016,174,172,99,P7-M04,P7,Lubrication/energy,0.529,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.554,True,Misalignment,0.704
+WO-2700017,178,176,108,P7-M13,P7,Bearing wear,0.52,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.516,True,Bearing wear,0.516
+WO-2700018,180,179,99,P7-M04,P7,Misalignment,0.999,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.709,True,Misalignment,0.709
+WO-2700019,182,181,10,P1-M11,P1,Thermal/cooling,0.803,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.529,True,Thermal/cooling,0.529
+WO-2700020,185,184,96,P7-M01,P7,Bearing wear,0.89,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.584,True,Bearing wear,0.584
+WO-2700021,187,186,105,P7-M10,P7,Misalignment,0.874,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.56,True,Misalignment,0.56
+WO-2700022,192,191,11,P1-M12,P1,Bearing wear,0.86,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.547,True,Bearing wear,0.547
+WO-2700023,194,193,108,P7-M13,P7,Misalignment,0.818,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.524,True,Misalignment,0.524
+WO-2700024,200,198,49,P4-M02,P4,Thermal/cooling,0.62,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.522,True,Thermal/cooling,0.522
+WO-2700025,202,200,14,P1-M15,P1,Thermal/cooling,0.621,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.583,True,Thermal/cooling,0.583
+WO-2700026,204,202,110,P7-M15,P7,Misalignment,0.685,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.528,True,Misalignment,0.528
+WO-2700027,205,204,0,P1-M01,P1,Lubrication/energy,0.959,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.556,True,Thermal/cooling,0.556
+WO-2700028,206,204,5,P1-M06,P1,Thermal/cooling,0.54,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.616,True,Thermal/cooling,0.616
+WO-2700029,206,204,61,P4-M14,P4,Thermal/cooling,0.759,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.598,True,Thermal/cooling,0.598
+WO-2700030,207,205,6,P1-M07,P1,Thermal/cooling,0.604,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.585,True,Thermal/cooling,0.585
+WO-2700031,207,205,108,P7-M13,P7,Lubrication/energy,0.658,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.453,True,Lubrication/energy,0.453
+WO-2700032,208,206,55,P4-M08,P4,Bearing wear,0.508,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.61,True,Bearing wear,0.61
+WO-2700033,212,210,2,P1-M03,P1,Thermal/cooling,0.51,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.52,True,Thermal/cooling,0.52
+WO-2700034,213,211,3,P1-M04,P1,Bearing wear,0.68,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.611,True,Bearing wear,0.611
+WO-2700035,218,217,101,P7-M06,P7,Bearing wear,0.842,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.577,True,Bearing wear,0.577
+WO-2700036,221,219,7,P1-M08,P1,Thermal/cooling,0.674,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.492,True,Thermal/cooling,0.492
+WO-2700037,221,219,51,P4-M04,P4,Lubrication/energy,0.724,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.57,True,Lubrication/energy,0.57
+WO-2700038,222,220,12,P1-M13,P1,Bearing wear,0.601,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.634,True,Bearing wear,0.634
+WO-2700039,223,221,102,P7-M07,P7,Lubrication/energy,0.797,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.613,True,Lubrication/energy,0.613
+WO-2700040,223,222,77,P5-M14,P5,Thermal/cooling,0.831,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.542,True,Thermal/cooling,0.542
+WO-2700041,224,222,0,P1-M01,P1,Thermal/cooling,0.511,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.613,True,Thermal/cooling,0.613
+WO-2700042,229,227,13,P1-M14,P1,Thermal/cooling,0.594,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.643,True,Thermal/cooling,0.643
+WO-2700043,229,228,6,P1-M07,P1,Bearing wear,0.84,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.592,True,Bearing wear,0.592
+WO-2700044,231,229,58,P4-M11,P4,Bearing wear,0.689,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.693,True,Bearing wear,0.693
+WO-2700045,231,230,99,P7-M04,P7,Thermal/cooling,0.963,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.594,True,Thermal/cooling,0.594
+WO-2700046,232,230,101,P7-M06,P7,Lubrication/energy,0.754,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.54,True,Thermal/cooling,0.585
+WO-2700047,234,233,49,P4-M02,P4,Bearing wear,0.932,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.564,True,Bearing wear,0.564
+WO-2700048,240,239,96,P7-M01,P7,Lubrication/energy,0.854,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.668,True,Lubrication/energy,0.668
+WO-2700049,240,239,106,P7-M11,P7,Misalignment,0.946,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.629,True,Misalignment,0.629
+WO-2700050,242,241,104,P7-M09,P7,Lubrication/energy,0.931,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.496,True,Bearing wear,0.503
+WO-2700051,243,241,15,P1-M16,P1,Bearing wear,0.73,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.557,True,Bearing wear,0.557
+WO-2700052,245,243,8,P1-M09,P1,Thermal/cooling,0.625,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.411,False,Lubrication/energy,0.424
+WO-2700053,245,244,99,P7-M04,P7,Bearing wear,0.972,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.605,True,Bearing wear,0.605
+WO-2700054,246,244,11,P1-M12,P1,Thermal/cooling,0.626,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.523,True,Lubrication/energy,0.532
+WO-2700055,247,246,57,P4-M10,P4,Thermal/cooling,0.872,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.481,True,Bearing wear,0.501
+WO-2700056,248,247,109,P7-M14,P7,Bearing wear,0.957,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.503,True,Lubrication/energy,0.52
+WO-2700057,249,248,101,P7-M06,P7,Thermal/cooling,0.913,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.607,True,Thermal/cooling,0.607
+WO-2700058,251,249,51,P4-M04,P4,Bearing wear,0.532,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.61,True,Bearing wear,0.61
+WO-2700059,255,253,97,P7-M02,P7,Lubrication/energy,0.759,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.579,True,Lubrication/energy,0.579
+WO-2700060,256,254,56,P4-M09,P4,Thermal/cooling,0.797,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.551,True,Thermal/cooling,0.551
+WO-2700061,256,255,106,P7-M11,P7,Thermal/cooling,0.888,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.635,True,Thermal/cooling,0.635
+WO-2700062,259,257,109,P7-M14,P7,Lubrication/energy,0.64,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.548,True,Lubrication/energy,0.548
+WO-2700063,259,258,2,P1-M03,P1,Lubrication/energy,0.914,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.548,True,Lubrication/energy,0.548
+WO-2700064,259,258,3,P1-M04,P1,Thermal/cooling,0.96,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.65,True,Thermal/cooling,0.65
+WO-2700065,259,258,105,P7-M10,P7,Bearing wear,0.935,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.604,True,Bearing wear,0.604
+WO-2700066,259,258,127,P8-M16,P8,Lubrication/energy,0.8,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.572,True,Lubrication/energy,0.572
+WO-2700067,261,260,13,P1-M14,P1,Misalignment,0.995,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.625,True,Misalignment,0.625
+WO-2700068,263,261,98,P7-M03,P7,Bearing wear,0.688,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.578,True,Bearing wear,0.578
+WO-2700069,268,267,102,P7-M07,P7,Bearing wear,0.898,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.623,True,Bearing wear,0.623
+WO-2700070,268,267,103,P7-M08,P7,Bearing wear,0.973,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.527,True,Bearing wear,0.527
+WO-2700071,269,267,9,P1-M10,P1,Bearing wear,0.593,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.609,True,Bearing wear,0.609
+WO-2700072,270,268,14,P1-M15,P1,Lubrication/energy,0.6,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.584,True,Lubrication/energy,0.584
+WO-2700073,270,268,110,P7-M15,P7,Lubrication/energy,0.608,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.559,True,Lubrication/energy,0.559
+WO-2700074,270,269,55,P4-M08,P4,Thermal/cooling,0.833,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.647,True,Thermal/cooling,0.647
+WO-2700075,272,271,98,P7-M03,P7,Lubrication/energy,0.867,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.577,True,Lubrication/energy,0.577
+WO-2700076,274,272,3,P1-M04,P1,Lubrication/energy,0.726,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.614,True,Lubrication/energy,0.614
+WO-2700077,277,275,54,P4-M07,P4,Thermal/cooling,0.57,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.632,True,Lubrication/energy,0.703
+WO-2700078,277,275,63,P4-M16,P4,Thermal/cooling,0.797,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.592,True,Thermal/cooling,0.592
+WO-2700079,277,275,118,P8-M07,P8,Lubrication/energy,0.617,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.535,True,Lubrication/energy,0.535
+WO-2700080,278,276,61,P4-M14,P4,Bearing wear,0.776,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.637,True,Bearing wear,0.637
+WO-2700081,279,278,105,P7-M10,P7,Lubrication/energy,0.972,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.567,True,Lubrication/energy,0.567
+WO-2700082,280,278,1,P1-M02,P1,Thermal/cooling,0.722,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.573,True,Thermal/cooling,0.573
+WO-2700083,280,279,71,P5-M08,P5,Thermal/cooling,0.901,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.551,True,Thermal/cooling,0.551
+WO-2700084,281,279,9,P1-M10,P1,Lubrication/energy,0.719,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.621,True,Lubrication/energy,0.621
+WO-2700085,282,281,10,P1-M11,P1,Bearing wear,0.964,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.649,True,Bearing wear,0.649
+WO-2700086,284,282,62,P4-M15,P4,Bearing wear,0.528,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.599,True,Bearing wear,0.599
+WO-2700087,285,283,100,P7-M05,P7,Lubrication/energy,0.569,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.549,True,Bearing wear,0.592
+WO-2700088,285,284,97,P7-M02,P7,Bearing wear,0.895,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.651,True,Bearing wear,0.651
+WO-2700089,287,285,15,P1-M16,P1,Lubrication/energy,0.787,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.629,True,Lubrication/energy,0.629
+WO-2700090,287,285,107,P7-M12,P7,Thermal/cooling,0.694,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.515,True,Bearing wear,0.61
+WO-2700091,288,286,7,P1-M08,P1,Bearing wear,0.615,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.538,True,Bearing wear,0.538
+WO-2700092,288,286,12,P1-M13,P1,Thermal/cooling,0.713,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.6,True,Thermal/cooling,0.6
+WO-2700093,290,289,58,P4-M11,P4,Thermal/cooling,0.917,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.7,True,Thermal/cooling,0.7
+WO-2700094,290,289,62,P4-M15,P4,Lubrication/energy,0.837,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.556,True,Lubrication/energy,0.556
+WO-2700095,291,289,59,P4-M12,P4,Lubrication/energy,0.672,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.602,True,Lubrication/energy,0.602
+WO-2700096,291,289,104,P7-M09,P7,Bearing wear,0.51,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.554,True,Bearing wear,0.554
+WO-2700097,291,289,109,P7-M14,P7,Thermal/cooling,0.687,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.573,True,Thermal/cooling,0.573
+WO-2700098,291,290,100,P7-M05,P7,Bearing wear,0.834,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.6,True,Bearing wear,0.6
+WO-2700099,292,290,51,P4-M04,P4,Thermal/cooling,0.763,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.692,True,Thermal/cooling,0.692
+WO-2700100,293,291,57,P4-M10,P4,Bearing wear,0.697,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.592,True,Bearing wear,0.592
+WO-2700101,293,292,54,P4-M07,P4,Lubrication/energy,0.832,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.73,True,Lubrication/energy,0.73
+WO-2700102,294,292,45,P3-M14,P3,Misalignment,0.684,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.588,True,Misalignment,0.588
+WO-2700103,297,296,50,P4-M03,P4,Lubrication/energy,0.824,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.527,True,Lubrication/energy,0.527
+WO-2700104,301,299,44,P3-M13,P3,Misalignment,0.546,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.499,True,Misalignment,0.499
+WO-2700105,301,300,0,P1-M01,P1,Bearing wear,0.993,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.57,True,Bearing wear,0.57
+WO-2700106,302,300,96,P7-M01,P7,Thermal/cooling,0.617,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.59,True,Thermal/cooling,0.59
+WO-2700107,303,301,107,P7-M12,P7,Bearing wear,0.594,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.643,True,Bearing wear,0.643
+WO-2700108,304,302,81,P6-M02,P6,Misalignment,0.567,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.554,True,Misalignment,0.554
+WO-2700109,306,304,110,P7-M15,P7,Thermal/cooling,0.534,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.528,True,Bearing wear,0.579
+WO-2700110,308,306,69,P5-M06,P5,Thermal/cooling,0.507,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.523,True,Thermal/cooling,0.523
+WO-2700111,309,308,48,P4-M01,P4,Lubrication/energy,0.979,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.58,True,Lubrication/energy,0.58
+WO-2700112,310,308,111,P7-M16,P7,Bearing wear,0.769,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.574,True,Bearing wear,0.574
+WO-2700113,312,311,104,P7-M09,P7,Thermal/cooling,0.845,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.512,True,Thermal/cooling,0.512
+WO-2700114,314,312,9,P1-M10,P1,Thermal/cooling,0.72,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.478,True,Thermal/cooling,0.478
+WO-2700115,315,313,85,P6-M06,P6,Lubrication/energy,0.599,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.496,True,Thermal/cooling,0.512
+WO-2700116,317,316,108,P7-M13,P7,Thermal/cooling,0.972,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.55,True,Thermal/cooling,0.55
+WO-2700117,319,317,35,P3-M04,P3,Bearing wear,0.685,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.506,True,Misalignment,0.61
+WO-2700118,319,318,58,P4-M11,P4,Lubrication/energy,0.851,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.638,True,Lubrication/energy,0.638
+WO-2700119,321,319,2,P1-M03,P1,Bearing wear,0.593,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.577,True,Bearing wear,0.577
+WO-2700120,321,320,4,P1-M05,P1,Thermal/cooling,0.894,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.537,True,Thermal/cooling,0.537
+WO-2700121,325,323,119,P8-M08,P8,Lubrication/energy,0.715,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.534,True,Lubrication/energy,0.534
+WO-2700122,325,324,52,P4-M05,P4,Bearing wear,0.848,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.558,True,Bearing wear,0.558
+WO-2700123,328,326,59,P4-M12,P4,Misalignment,0.508,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.583,True,Misalignment,0.583
+WO-2700124,328,327,15,P1-M16,P1,Thermal/cooling,0.954,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.593,True,Thermal/cooling,0.593
+WO-2700125,329,327,13,P1-M14,P1,Lubrication/energy,0.697,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.565,True,Lubrication/energy,0.565
+WO-2700126,330,328,110,P7-M15,P7,Bearing wear,0.503,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.61,True,Bearing wear,0.61
+WO-2700127,331,329,8,P1-M09,P1,Lubrication/energy,0.749,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.543,True,Bearing wear,0.557
+WO-2700128,332,330,11,P1-M12,P1,Lubrication/energy,0.659,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.641,True,Lubrication/energy,0.641
+WO-2700129,333,331,39,P3-M08,P3,Misalignment,0.644,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.644,True,Misalignment,0.644
+WO-2700130,335,334,54,P4-M07,P4,Bearing wear,0.864,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.632,True,Bearing wear,0.632
+WO-2700131,335,334,59,P4-M12,P4,Thermal/cooling,0.899,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.535,True,Bearing wear,0.572
+WO-2700132,336,334,63,P4-M16,P4,Lubrication/energy,0.628,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.481,True,Bearing wear,0.525
+WO-2700133,338,337,14,P1-M15,P1,Bearing wear,0.989,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.596,True,Bearing wear,0.596
+WO-2700134,342,341,4,P1-M05,P1,Bearing wear,0.968,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.546,True,Lubrication/energy,0.563
+WO-2700135,343,341,72,P5-M09,P5,Lubrication/energy,0.77,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.541,True,Lubrication/energy,0.541
+WO-2700136,343,341,79,P5-M16,P5,Thermal/cooling,0.578,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.495,True,Thermal/cooling,0.495
+WO-2700137,344,343,10,P1-M11,P1,Lubrication/energy,0.987,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.509,True,Lubrication/energy,0.509
+WO-2700138,344,343,86,P6-M07,P6,Misalignment,0.935,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.742,True,Misalignment,0.742
+WO-2700139,345,343,49,P4-M02,P4,Lubrication/energy,0.509,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.525,True,Lubrication/energy,0.525
+WO-2700140,345,344,8,P1-M09,P1,Bearing wear,0.826,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.576,True,Bearing wear,0.576
+WO-2700141,348,346,103,P7-M08,P7,Lubrication/energy,0.548,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.59,True,Lubrication/energy,0.59
+WO-2700142,350,348,61,P4-M14,P4,Lubrication/energy,0.571,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.556,True,Lubrication/energy,0.556
+WO-2700143,352,350,12,P1-M13,P1,Bearing wear,0.567,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.569,True,Bearing wear,0.569
+WO-2700144,352,351,60,P4-M13,P4,Bearing wear,0.962,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.651,True,Bearing wear,0.651
+WO-2700145,353,352,53,P4-M06,P4,Thermal/cooling,0.872,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.569,True,Thermal/cooling,0.569
+WO-2700146,354,353,48,P4-M01,P4,Thermal/cooling,0.879,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.594,True,Thermal/cooling,0.594
+WO-2700147,355,354,1,P1-M02,P1,Lubrication/energy,0.984,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.596,True,Lubrication/energy,0.596
+WO-2700148,358,357,3,P1-M04,P1,Misalignment,0.873,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.362,False,Bearing wear,0.399
+WO-2700149,362,361,1,P1-M02,P1,Bearing wear,0.992,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.586,True,Bearing wear,0.586
+WO-2700150,364,362,48,P4-M01,P4,Bearing wear,0.78,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.582,True,Misalignment,0.686
+WO-2700151,365,363,55,P4-M08,P4,Lubrication/energy,0.549,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.554,True,Lubrication/energy,0.554
+WO-2700152,366,364,35,P3-M04,P3,Misalignment,0.726,pull,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.619,True,Misalignment,0.619
+WO-2700153,367,365,113,P8-M02,P8,Lubrication/energy,0.53,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.552,True,Lubrication/energy,0.552
+WO-2700154,367,366,52,P4-M05,P4,Lubrication/energy,0.851,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.59,True,Lubrication/energy,0.59
+WO-2700155,369,367,32,P3-M01,P3,Misalignment,0.614,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.478,True,Bearing wear,0.523
+WO-2700156,369,367,60,P4-M13,P4,Lubrication/energy,0.712,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.57,True,Lubrication/energy,0.57
+WO-2700157,374,372,48,P4-M01,P4,Misalignment,0.782,pull,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.697,True,Misalignment,0.697
+WO-2700158,374,373,63,P4-M16,P4,Bearing wear,0.906,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.588,True,Bearing wear,0.588
+WO-2700159,375,374,20,P2-M05,P2,Lubrication/energy,0.904,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.626,True,Lubrication/energy,0.626
+WO-2700160,376,374,59,P4-M12,P4,Bearing wear,0.505,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.622,True,Bearing wear,0.622
+WO-2700161,376,374,107,P7-M12,P7,Lubrication/energy,0.519,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.723,True,Lubrication/energy,0.723
+WO-2700162,376,375,6,P1-M07,P1,Lubrication/energy,0.865,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.556,True,Lubrication/energy,0.556
+WO-2700163,377,376,13,P1-M14,P1,Bearing wear,0.85,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.65,True,Bearing wear,0.65
+WO-2700164,379,378,65,P5-M02,P5,Thermal/cooling,0.902,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.588,True,Thermal/cooling,0.588
+WO-2700165,380,378,90,P6-M11,P6,Misalignment,0.54,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.561,True,Misalignment,0.561
+WO-2700166,384,383,97,P7-M02,P7,Thermal/cooling,0.918,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.64,True,Thermal/cooling,0.64
+WO-2700167,386,385,6,P1-M07,P1,Thermal/cooling,0.904,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.561,True,Thermal/cooling,0.561
+WO-2700168,387,385,57,P4-M10,P4,Lubrication/energy,0.575,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.509,True,Lubrication/energy,0.509
+WO-2700169,389,387,107,P7-M12,P7,Misalignment,0.752,pull,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.643,True,Misalignment,0.643
+WO-2700170,390,388,121,P8-M10,P8,Lubrication/energy,0.656,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.546,True,Lubrication/energy,0.546
+WO-2700171,390,389,5,P1-M06,P1,Lubrication/energy,0.957,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.612,True,Lubrication/energy,0.612
+WO-2700172,391,390,74,P5-M11,P5,Thermal/cooling,0.863,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.53,True,Thermal/cooling,0.53
+WO-2700173,392,390,44,P3-M13,P3,Lubrication/energy,0.649,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.576,True,Lubrication/energy,0.576
+WO-2700174,392,391,96,P7-M01,P7,Bearing wear,0.896,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.546,True,Bearing wear,0.546
+WO-2700175,393,392,56,P4-M09,P4,Lubrication/energy,0.899,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.636,True,Lubrication/energy,0.636
+WO-2700176,393,392,62,P4-M15,P4,Thermal/cooling,0.877,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.66,True,Thermal/cooling,0.66
+WO-2700177,396,394,21,P2-M06,P2,Misalignment,0.767,pull,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.473,True,Misalignment,0.473
+WO-2700178,399,398,85,P6-M06,P6,Thermal/cooling,0.805,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.559,True,Thermal/cooling,0.559
+WO-2700179,400,399,87,P6-M08,P6,Bearing wear,0.89,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.567,True,Bearing wear,0.567
+WO-2700180,403,401,53,P4-M06,P4,Bearing wear,0.702,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.572,True,Bearing wear,0.572
+WO-2700181,403,402,2,P1-M03,P1,Misalignment,1.0,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.566,True,Misalignment,0.566
+WO-2700182,404,402,47,P3-M16,P3,Bearing wear,0.725,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.547,True,Bearing wear,0.547
+WO-2700183,404,403,103,P7-M08,P7,Thermal/cooling,0.92,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.529,True,Thermal/cooling,0.529
+WO-2700184,404,403,112,P8-M01,P8,Lubrication/energy,0.912,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.596,True,Lubrication/energy,0.596
+WO-2700185,405,404,100,P7-M05,P7,Thermal/cooling,0.937,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.564,True,Thermal/cooling,0.564
+WO-2700186,406,404,106,P7-M11,P7,Lubrication/energy,0.724,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.639,True,Lubrication/energy,0.639
+WO-2700187,408,406,5,P1-M06,P1,Thermal/cooling,0.536,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.471,True,Bearing wear,0.566
+WO-2700188,408,407,4,P1-M05,P1,Lubrication/energy,0.949,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.659,True,Lubrication/energy,0.659
+WO-2700189,410,409,42,P3-M11,P3,Bearing wear,0.911,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.538,True,Bearing wear,0.538
+WO-2700190,411,409,43,P3-M12,P3,Lubrication/energy,0.755,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.514,True,Misalignment,0.701
+WO-2700191,412,411,23,P2-M08,P2,Lubrication/energy,0.913,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.57,True,Lubrication/energy,0.57
+WO-2700192,416,414,124,P8-M13,P8,Lubrication/energy,0.763,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.519,True,Lubrication/energy,0.519
+WO-2700193,417,416,3,P1-M04,P1,Misalignment,0.977,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.445,False,Bearing wear,0.529
+WO-2700194,417,416,43,P3-M12,P3,Misalignment,1.0,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.702,True,Misalignment,0.702
+WO-2700195,422,420,66,P5-M03,P5,Thermal/cooling,0.708,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.496,True,Thermal/cooling,0.496
+WO-2700196,422,421,11,P1-M12,P1,Bearing wear,0.84,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.532,True,Misalignment,0.583
+WO-2700197,423,422,119,P8-M08,P8,Bearing wear,0.871,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.601,True,Bearing wear,0.601
+WO-2700198,424,422,7,P1-M08,P1,Lubrication/energy,0.747,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.512,True,Lubrication/energy,0.512
+WO-2700199,424,422,56,P4-M09,P4,Misalignment,0.642,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.574,True,Misalignment,0.574
+WO-2700200,424,422,125,P8-M14,P8,Lubrication/energy,0.576,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.635,True,Lubrication/energy,0.635
+WO-2700201,425,424,33,P3-M02,P3,Bearing wear,0.811,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.521,True,Bearing wear,0.521
+WO-2700202,427,426,38,P3-M07,P3,Misalignment,0.946,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.584,True,Misalignment,0.584
+WO-2700203,428,427,73,P5-M10,P5,Thermal/cooling,0.8,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.542,True,Thermal/cooling,0.542
+WO-2700204,429,428,3,P1-M04,P1,Misalignment,0.836,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.369,False,Bearing wear,0.548
+WO-2700205,430,428,45,P3-M14,P3,Bearing wear,0.512,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.578,True,Bearing wear,0.578
+WO-2700206,430,429,99,P7-M04,P7,Lubrication/energy,0.846,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.564,True,Lubrication/energy,0.564
+WO-2700207,431,429,102,P7-M07,P7,Thermal/cooling,0.551,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.56,True,Thermal/cooling,0.56
+WO-2700208,434,432,50,P4-M03,P4,Thermal/cooling,0.654,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.583,True,Thermal/cooling,0.583
+WO-2700209,435,433,64,P5-M01,P5,Thermal/cooling,0.594,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.575,True,Thermal/cooling,0.575
+WO-2700210,438,436,3,P1-M04,P1,Bearing wear,0.506,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.566,True,Bearing wear,0.566
+WO-2700211,438,436,69,P5-M06,P5,Misalignment,0.625,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.527,True,Misalignment,0.527
+WO-2700212,438,436,120,P8-M09,P8,Misalignment,0.694,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.541,True,Misalignment,0.541
+WO-2700213,438,437,45,P3-M14,P3,Lubrication/energy,0.993,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.55,True,Lubrication/energy,0.55
+WO-2700214,438,437,46,P3-M15,P3,Bearing wear,0.813,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.498,True,Bearing wear,0.498
+WO-2700215,439,437,97,P7-M02,P7,Bearing wear,0.503,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.59,True,Bearing wear,0.59
+WO-2700216,440,438,105,P7-M10,P7,Thermal/cooling,0.654,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.561,True,Thermal/cooling,0.561
+WO-2700217,441,439,50,P4-M03,P4,Bearing wear,0.502,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.587,True,Bearing wear,0.587
+WO-2700218,442,440,51,P4-M04,P4,Misalignment,0.742,pull,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.605,True,Misalignment,0.605
+WO-2700219,442,441,15,P1-M16,P1,Misalignment,0.92,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.502,True,Misalignment,0.502
+WO-2700220,442,441,32,P3-M01,P3,Bearing wear,0.819,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.601,True,Bearing wear,0.601
+WO-2700221,445,444,122,P8-M11,P8,Bearing wear,0.984,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.573,True,Bearing wear,0.573
+WO-2700222,449,447,2,P1-M03,P1,Thermal/cooling,0.657,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.514,True,Thermal/cooling,0.514
+WO-2700223,450,448,52,P4-M05,P4,Thermal/cooling,0.526,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.595,True,Thermal/cooling,0.595
+WO-2700224,450,449,81,P6-M02,P6,Thermal/cooling,0.823,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.609,True,Thermal/cooling,0.609
+WO-2700225,451,449,42,P3-M11,P3,Lubrication/energy,0.79,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.516,True,Lubrication/energy,0.516
+WO-2700226,452,450,101,P7-M06,P7,Bearing wear,0.728,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.605,True,Bearing wear,0.605
+WO-2700227,452,451,108,P7-M13,P7,Bearing wear,0.932,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.515,True,Bearing wear,0.515
+WO-2700228,456,454,24,P2-M09,P2,Lubrication/energy,0.653,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.533,True,Lubrication/energy,0.533
+WO-2700229,456,454,111,P7-M16,P7,Thermal/cooling,0.751,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.567,True,Thermal/cooling,0.567
+WO-2700230,457,455,70,P5-M07,P5,Thermal/cooling,0.532,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.608,True,Lubrication/energy,0.621
+WO-2700231,459,457,13,P1-M14,P1,Misalignment,0.672,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.468,True,Thermal/cooling,0.489
+WO-2700232,460,459,82,P6-M03,P6,Bearing wear,0.913,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.558,True,Bearing wear,0.558
+WO-2700233,463,461,95,P6-M16,P6,Lubrication/energy,0.765,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.483,True,Thermal/cooling,0.499
+WO-2700234,466,464,122,P8-M11,P8,Lubrication/energy,0.673,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.566,True,Lubrication/energy,0.566
+WO-2700235,466,465,5,P1-M06,P1,Bearing wear,0.967,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.635,True,Bearing wear,0.635
+WO-2700236,466,465,17,P2-M02,P2,Lubrication/energy,0.808,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.504,True,Lubrication/energy,0.504
+WO-2700237,468,467,116,P8-M05,P8,Lubrication/energy,0.885,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.568,True,Lubrication/energy,0.568
+WO-2700238,469,467,111,P7-M16,P7,Lubrication/energy,0.649,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.55,True,Lubrication/energy,0.55
+WO-2700239,472,470,9,P1-M10,P1,Bearing wear,0.577,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.549,True,Bearing wear,0.549
+WO-2700240,472,471,61,P4-M14,P4,Thermal/cooling,0.824,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.48,True,Thermal/cooling,0.48
+WO-2700241,474,473,67,P5-M04,P5,Thermal/cooling,0.982,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.62,True,Thermal/cooling,0.62
+WO-2700242,476,474,58,P4-M11,P4,Misalignment,0.647,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.409,False,Bearing wear,0.57
+WO-2700243,478,477,49,P4-M02,P4,Thermal/cooling,0.882,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.572,True,Thermal/cooling,0.572
+WO-2700244,480,478,56,P4-M09,P4,Thermal/cooling,0.75,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.394,False,Bearing wear,0.598
+WO-2700245,481,479,95,P6-M16,P6,Misalignment,0.62,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.597,True,Misalignment,0.597
+WO-2700246,482,480,75,P5-M12,P5,Bearing wear,0.711,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.54,True,Lubrication/energy,0.622
+WO-2700247,482,481,108,P7-M13,P7,Lubrication/energy,0.932,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.433,False,Lubrication/energy,0.433
+WO-2700248,483,481,113,P8-M02,P8,Bearing wear,0.616,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.564,True,Bearing wear,0.564
+WO-2700249,483,482,90,P6-M11,P6,Misalignment,1.0,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.853,True,Misalignment,0.853
+WO-2700250,484,483,99,P7-M04,P7,Bearing wear,0.949,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.601,True,Bearing wear,0.601
+WO-2700251,485,483,12,P1-M13,P1,Lubrication/energy,0.79,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.622,True,Lubrication/energy,0.622
+WO-2700252,486,485,0,P1-M01,P1,Misalignment,0.905,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.709,True,Misalignment,0.709
+WO-2700253,486,485,106,P7-M11,P7,Bearing wear,0.98,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.682,True,Bearing wear,0.682
+WO-2700254,489,487,75,P5-M12,P5,Lubrication/energy,0.56,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.624,True,Lubrication/energy,0.624
+WO-2700255,489,488,89,P6-M10,P6,Lubrication/energy,0.865,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.522,True,Lubrication/energy,0.522
+WO-2700256,491,489,49,P4-M02,P4,Bearing wear,0.768,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.528,True,Bearing wear,0.528
+WO-2700257,495,493,0,P1-M01,P1,Thermal/cooling,0.701,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.645,True,Thermal/cooling,0.645
+WO-2700258,497,496,25,P2-M10,P2,Bearing wear,0.903,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.523,True,Misalignment,0.551
+WO-2700259,497,496,40,P3-M09,P3,Bearing wear,0.924,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.566,True,Lubrication/energy,0.569
+WO-2700260,498,497,14,P1-M15,P1,Thermal/cooling,0.877,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.596,True,Thermal/cooling,0.596
+WO-2700261,500,499,36,P3-M05,P3,Bearing wear,0.979,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.643,True,Bearing wear,0.643
+WO-2700262,501,499,35,P3-M04,P3,Lubrication/energy,0.507,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.509,True,Lubrication/energy,0.509
+WO-2700263,502,500,93,P6-M14,P6,Thermal/cooling,0.772,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.475,True,Bearing wear,0.522
+WO-2700264,504,503,25,P2-M10,P2,Misalignment,0.819,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.552,True,Misalignment,0.552
+WO-2700265,504,503,86,P6-M07,P6,Lubrication/energy,0.847,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.614,True,Lubrication/energy,0.614
+WO-2700266,505,503,114,P8-M03,P8,Lubrication/energy,0.746,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.542,True,Lubrication/energy,0.542
+WO-2700267,506,504,4,P1-M05,P1,Thermal/cooling,0.613,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.598,True,Thermal/cooling,0.598
+WO-2700268,507,505,40,P3-M09,P3,Lubrication/energy,0.66,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.579,True,Lubrication/energy,0.579
+WO-2700269,507,506,124,P8-M13,P8,Bearing wear,0.971,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.573,True,Bearing wear,0.573
+WO-2700270,509,508,41,P3-M10,P3,Bearing wear,0.91,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.628,True,Bearing wear,0.628
+WO-2700271,509,508,123,P8-M12,P8,Lubrication/energy,0.906,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.549,True,Lubrication/energy,0.549
+WO-2700272,510,508,94,P6-M15,P6,Lubrication/energy,0.673,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.509,True,Lubrication/energy,0.509
+WO-2700273,512,510,43,P3-M12,P3,Bearing wear,0.537,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.619,True,Bearing wear,0.619
+WO-2700274,512,510,89,P6-M10,P6,Thermal/cooling,0.625,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.435,False,Misalignment,0.652
+WO-2700275,512,511,76,P5-M13,P5,Lubrication/energy,0.855,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.614,True,Lubrication/energy,0.614
+WO-2700276,513,512,117,P8-M06,P8,Lubrication/energy,0.808,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.578,True,Lubrication/energy,0.578
+WO-2700277,514,512,51,P4-M04,P4,Thermal/cooling,0.726,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.5,True,Lubrication/energy,0.64
+WO-2700278,514,512,74,P5-M11,P5,Bearing wear,0.739,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.509,True,Bearing wear,0.509
+WO-2700279,516,514,4,P1-M05,P1,Misalignment,0.523,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.309,False,Bearing wear,0.38
+WO-2700280,516,514,69,P5-M06,P5,Lubrication/energy,0.725,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.59,True,Lubrication/energy,0.59
+WO-2700281,517,515,109,P7-M14,P7,Lubrication/energy,0.588,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.53,True,Bearing wear,0.589
+WO-2700282,517,516,10,P1-M11,P1,Bearing wear,0.875,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.605,True,Thermal/cooling,0.684
+WO-2700283,517,516,102,P7-M07,P7,Lubrication/energy,0.925,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.713,True,Lubrication/energy,0.713
+WO-2700284,518,516,31,P2-M16,P2,Bearing wear,0.527,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.554,True,Bearing wear,0.554
+WO-2700285,518,516,79,P5-M16,P5,Lubrication/energy,0.515,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.51,True,Lubrication/energy,0.51
+WO-2700286,518,517,15,P1-M16,P1,Thermal/cooling,0.886,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.579,True,Thermal/cooling,0.579
+WO-2700287,518,517,89,P6-M10,P6,Misalignment,0.985,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.653,True,Misalignment,0.653
+WO-2700288,521,519,51,P4-M04,P4,Lubrication/energy,0.735,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.653,True,Lubrication/energy,0.653
+WO-2700289,521,519,103,P7-M08,P7,Bearing wear,0.758,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.582,True,Bearing wear,0.582
+WO-2700290,522,521,55,P4-M08,P4,Bearing wear,0.821,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.596,True,Bearing wear,0.596
+WO-2700291,523,522,2,P1-M03,P1,Bearing wear,0.986,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.627,True,Bearing wear,0.627
+WO-2700292,523,522,13,P1-M14,P1,Thermal/cooling,0.909,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.607,True,Thermal/cooling,0.607
+WO-2700293,523,522,109,P7-M14,P7,Bearing wear,0.981,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.604,True,Bearing wear,0.604
+WO-2700294,527,526,58,P4-M11,P4,Bearing wear,0.983,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.673,True,Bearing wear,0.673
+WO-2700295,528,526,56,P4-M09,P4,Bearing wear,0.73,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.647,True,Bearing wear,0.647
+WO-2700296,528,526,120,P8-M09,P8,Lubrication/energy,0.71,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.568,True,Lubrication/energy,0.568
+WO-2700297,530,528,68,P5-M05,P5,Bearing wear,0.518,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.564,True,Bearing wear,0.564
+WO-2700298,530,528,117,P8-M06,P8,Bearing wear,0.71,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.538,True,Bearing wear,0.538
+WO-2700299,531,530,66,P5-M03,P5,Bearing wear,0.839,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.554,True,Bearing wear,0.554
+WO-2700300,533,532,96,P7-M01,P7,Misalignment,0.977,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.575,True,Lubrication/energy,0.604
+WO-2700301,535,534,114,P8-M03,P8,Thermal/cooling,0.862,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.507,True,Bearing wear,0.525
+WO-2700302,537,536,105,P7-M10,P7,Lubrication/energy,0.892,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.451,True,Bearing wear,0.536
+WO-2700303,538,537,77,P5-M14,P5,Thermal/cooling,0.851,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.534,True,Bearing wear,0.559
+WO-2700304,539,537,75,P5-M12,P5,Thermal/cooling,0.751,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.57,True,Thermal/cooling,0.57
+WO-2700305,539,538,1,P1-M02,P1,Misalignment,0.821,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.675,True,Misalignment,0.675
+WO-2700306,539,538,15,P1-M16,P1,Bearing wear,0.862,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.54,True,Bearing wear,0.54
+WO-2700307,540,538,53,P4-M06,P4,Lubrication/energy,0.769,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.608,True,Lubrication/energy,0.608
+WO-2700308,540,538,101,P7-M06,P7,Lubrication/energy,0.564,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.507,True,Lubrication/energy,0.507
+WO-2700309,542,540,2,P1-M03,P1,Lubrication/energy,0.696,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.617,True,Lubrication/energy,0.617
+WO-2700310,542,540,12,P1-M13,P1,Bearing wear,0.539,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.651,True,Bearing wear,0.651
+WO-2700311,542,540,39,P3-M08,P3,Lubrication/energy,0.792,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.591,True,Bearing wear,0.599
+WO-2700312,543,541,6,P1-M07,P1,Bearing wear,0.659,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.591,True,Bearing wear,0.591
+WO-2700313,543,541,14,P1-M15,P1,Bearing wear,0.612,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.532,True,Bearing wear,0.532
+WO-2700314,543,542,9,P1-M10,P1,Lubrication/energy,0.849,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.545,True,Lubrication/energy,0.545
+WO-2700315,546,544,41,P3-M10,P3,Lubrication/energy,0.62,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.515,True,Lubrication/energy,0.515
+WO-2700316,547,545,34,P3-M03,P3,Lubrication/energy,0.777,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.575,True,Lubrication/energy,0.575
+WO-2700317,548,546,70,P5-M07,P5,Lubrication/energy,0.551,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.697,True,Lubrication/energy,0.697
+WO-2700318,548,547,102,P7-M07,P7,Misalignment,0.999,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.789,True,Misalignment,0.789
+WO-2700319,549,548,71,P5-M08,P5,Lubrication/energy,0.818,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.578,True,Lubrication/energy,0.578
+WO-2700320,551,549,10,P1-M11,P1,Thermal/cooling,0.76,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.761,True,Thermal/cooling,0.761
+WO-2700321,552,550,3,P1-M04,P1,Lubrication/energy,0.646,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.603,True,Thermal/cooling,0.621
+WO-2700322,553,551,105,P7-M10,P7,Bearing wear,0.667,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.549,True,Bearing wear,0.549
+WO-2700323,554,552,26,P2-M11,P2,Lubrication/energy,0.646,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.611,True,Lubrication/energy,0.611
+WO-2700324,555,553,110,P7-M15,P7,Lubrication/energy,0.736,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.543,True,Lubrication/energy,0.543
+WO-2700325,558,557,28,P2-M13,P2,Lubrication/energy,0.834,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.561,True,Lubrication/energy,0.561
+WO-2700326,561,559,3,P1-M04,P1,Thermal/cooling,0.694,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.64,True,Thermal/cooling,0.64
+WO-2700327,562,561,51,P4-M04,P4,Misalignment,0.838,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.399,False,Bearing wear,0.569
+WO-2700328,563,561,84,P6-M05,P6,Bearing wear,0.544,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.56,True,Bearing wear,0.56
+WO-2700329,565,564,60,P4-M13,P4,Thermal/cooling,0.86,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.676,True,Thermal/cooling,0.676
+WO-2700330,566,564,8,P1-M09,P1,Thermal/cooling,0.718,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.52,True,Thermal/cooling,0.52
+WO-2700331,569,567,98,P7-M03,P7,Lubrication/energy,0.57,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.554,True,Bearing wear,0.601
+WO-2700332,570,569,61,P4-M14,P4,Bearing wear,0.919,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.627,True,Bearing wear,0.627
+WO-2700333,572,570,118,P8-M07,P8,Bearing wear,0.581,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.566,True,Bearing wear,0.566
+WO-2700334,572,571,78,P5-M15,P5,Thermal/cooling,0.891,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.638,True,Thermal/cooling,0.638
+WO-2700335,573,571,63,P4-M16,P4,Thermal/cooling,0.597,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.583,True,Thermal/cooling,0.583
+WO-2700336,573,571,73,P5-M10,P5,Lubrication/energy,0.728,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.54,True,Lubrication/energy,0.54
+WO-2700337,575,574,11,P1-M12,P1,Misalignment,0.994,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.658,True,Misalignment,0.658
+WO-2700338,575,574,92,P6-M13,P6,Lubrication/energy,0.844,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.52,True,Misalignment,0.591
+WO-2700339,578,577,22,P2-M07,P2,Lubrication/energy,0.956,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.649,True,Lubrication/energy,0.649
+WO-2700340,578,577,97,P7-M02,P7,Bearing wear,0.895,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.64,True,Bearing wear,0.64
+WO-2700341,579,577,9,P1-M10,P1,Thermal/cooling,0.588,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.399,False,Thermal/cooling,0.399
+WO-2700342,579,578,78,P5-M15,P5,Lubrication/energy,0.907,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.585,True,Lubrication/energy,0.585
+WO-2700343,580,578,62,P4-M15,P4,Bearing wear,0.656,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.548,True,Bearing wear,0.548
+WO-2700344,580,578,104,P7-M09,P7,Lubrication/energy,0.613,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.521,True,Lubrication/energy,0.521
+WO-2700345,581,579,0,P1-M01,P1,Lubrication/energy,0.768,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.59,True,Lubrication/energy,0.59
+WO-2700346,582,580,83,P6-M04,P6,Thermal/cooling,0.7,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.577,True,Lubrication/energy,0.629
+WO-2700347,583,582,76,P5-M13,P5,Bearing wear,0.913,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.564,True,Bearing wear,0.564
+WO-2700348,584,582,91,P6-M12,P6,Lubrication/energy,0.747,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.624,True,Lubrication/energy,0.624
+WO-2700349,584,582,102,P7-M07,P7,Bearing wear,0.63,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.622,True,Bearing wear,0.622
+WO-2700350,586,584,88,P6-M09,P6,Thermal/cooling,0.504,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.628,True,Thermal/cooling,0.628
+WO-2700351,587,585,116,P8-M05,P8,Bearing wear,0.631,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.578,True,Bearing wear,0.578
+WO-2700352,587,586,47,P3-M16,P3,Lubrication/energy,0.986,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.478,True,Lubrication/energy,0.478
+WO-2700353,590,588,44,P3-M13,P3,Bearing wear,0.516,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.576,True,Bearing wear,0.576
+WO-2700354,590,588,77,P5-M14,P5,Bearing wear,0.663,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.588,True,Bearing wear,0.588
+WO-2700355,590,589,6,P1-M07,P1,Thermal/cooling,0.981,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.697,True,Thermal/cooling,0.697
+WO-2700356,590,589,15,P1-M16,P1,Misalignment,0.852,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.641,True,Misalignment,0.641
+WO-2700357,590,589,55,P4-M08,P4,Thermal/cooling,0.911,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.577,True,Thermal/cooling,0.577
+WO-2700358,590,589,66,P5-M03,P5,Lubrication/energy,0.811,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.545,True,Lubrication/energy,0.545
+WO-2700359,590,589,91,P6-M12,P6,Misalignment,0.989,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.556,True,Misalignment,0.556
+WO-2700360,591,589,1,P1-M02,P1,Thermal/cooling,0.56,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.549,True,Thermal/cooling,0.549
+WO-2700361,591,589,120,P8-M09,P8,Bearing wear,0.787,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.593,True,Bearing wear,0.593
+WO-2700362,591,590,10,P1-M11,P1,Misalignment,0.9,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.638,True,Misalignment,0.638
+WO-2700363,591,590,31,P2-M16,P2,Thermal/cooling,0.809,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.594,True,Thermal/cooling,0.594
+WO-2700364,591,590,83,P6-M04,P6,Lubrication/energy,0.871,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.637,True,Lubrication/energy,0.637
+WO-2700365,592,590,51,P4-M04,P4,Bearing wear,0.674,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.61,True,Bearing wear,0.61
+WO-2700366,593,592,17,P2-M02,P2,Misalignment,0.95,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.625,True,Misalignment,0.625
+WO-2700367,595,594,96,P7-M01,P7,Bearing wear,0.929,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.625,True,Lubrication/energy,0.715
+WO-2700368,596,594,126,P8-M15,P8,Thermal/cooling,0.509,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.61,True,Thermal/cooling,0.61
+WO-2700369,597,596,23,P2-M08,P2,Thermal/cooling,0.965,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.557,True,Thermal/cooling,0.557
+WO-2700370,599,597,29,P2-M14,P2,Thermal/cooling,0.518,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.529,True,Thermal/cooling,0.529
+WO-2700371,599,597,68,P5-M05,P5,Thermal/cooling,0.578,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.62,True,Thermal/cooling,0.62
+WO-2700372,600,599,19,P2-M04,P2,Bearing wear,0.835,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.577,True,Bearing wear,0.577
+WO-2700373,601,599,90,P6-M11,P6,Lubrication/energy,0.747,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.531,True,Bearing wear,0.598
+WO-2700374,603,601,12,P1-M13,P1,Thermal/cooling,0.699,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.614,True,Thermal/cooling,0.614
+WO-2700375,603,601,69,P5-M06,P5,Bearing wear,0.638,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.539,True,Bearing wear,0.539
+WO-2700376,603,602,98,P7-M03,P7,Bearing wear,0.869,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.643,True,Bearing wear,0.643
+WO-2700377,605,603,106,P7-M11,P7,Thermal/cooling,0.639,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.651,True,Thermal/cooling,0.651
+WO-2700378,606,604,15,P1-M16,P1,Lubrication/energy,0.685,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.656,True,Lubrication/energy,0.656
+WO-2700379,606,605,13,P1-M14,P1,Bearing wear,0.996,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.631,True,Bearing wear,0.631
+WO-2700380,607,605,96,P7-M01,P7,Lubrication/energy,0.644,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.738,True,Lubrication/energy,0.738
+WO-2700381,607,606,54,P4-M07,P4,Bearing wear,0.949,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.57,True,Bearing wear,0.57
+WO-2700382,608,606,126,P8-M15,P8,Bearing wear,0.783,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.459,True,Lubrication/energy,0.569
+WO-2700383,609,607,46,P3-M15,P3,Thermal/cooling,0.65,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.517,True,Thermal/cooling,0.517
+WO-2700384,609,607,100,P7-M05,P7,Bearing wear,0.597,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.589,True,Bearing wear,0.589
+WO-2700385,610,609,30,P2-M15,P2,Misalignment,0.814,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.496,True,Bearing wear,0.626
+WO-2700386,612,611,7,P1-M08,P1,Thermal/cooling,0.959,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.579,True,Thermal/cooling,0.579
+WO-2700387,613,612,39,P3-M08,P3,Bearing wear,0.801,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.655,True,Bearing wear,0.655
+WO-2700388,614,613,104,P7-M09,P7,Misalignment,1.0,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.812,True,Misalignment,0.812
+WO-2700389,615,614,86,P6-M07,P6,Thermal/cooling,0.893,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.394,False,Bearing wear,0.629
+WO-2700390,616,615,14,P1-M15,P1,Lubrication/energy,0.907,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.594,True,Lubrication/energy,0.594
+WO-2700391,616,615,118,P8-M07,P8,Lubrication/energy,0.851,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.546,True,Lubrication/energy,0.546
+WO-2700392,617,615,92,P6-M13,P6,Bearing wear,0.523,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.445,False,Misalignment,0.6
+WO-2700393,618,616,57,P4-M10,P4,Bearing wear,0.582,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.608,True,Bearing wear,0.608
+WO-2700394,620,618,21,P2-M06,P2,Lubrication/energy,0.76,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.449,False,Lubrication/energy,0.449
+WO-2700395,621,620,87,P6-M08,P6,Misalignment,1.0,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.873,True,Misalignment,0.873
+WO-2700396,622,621,86,P6-M07,P6,Bearing wear,0.8,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.634,True,Bearing wear,0.634
+WO-2700397,623,622,84,P6-M05,P6,Lubrication/energy,0.997,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.574,True,Lubrication/energy,0.574
+WO-2700398,623,622,120,P8-M09,P8,Thermal/cooling,0.939,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.453,True,Thermal/cooling,0.453
+WO-2700399,624,622,97,P7-M02,P7,Lubrication/energy,0.598,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.55,True,Lubrication/energy,0.55
+WO-2700400,625,623,60,P4-M13,P4,Bearing wear,0.615,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.517,True,Bearing wear,0.517
+WO-2700401,625,624,114,P8-M03,P8,Bearing wear,0.876,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.596,True,Bearing wear,0.596
+WO-2700402,627,625,24,P2-M09,P2,Thermal/cooling,0.559,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.523,True,Thermal/cooling,0.523
+WO-2700403,627,625,80,P6-M01,P6,Lubrication/energy,0.589,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.613,True,Lubrication/energy,0.613
+WO-2700404,627,625,93,P6-M14,P6,Bearing wear,0.557,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.619,True,Bearing wear,0.619
+WO-2700405,627,625,115,P8-M04,P8,Thermal/cooling,0.533,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.519,True,Thermal/cooling,0.519
+WO-2700406,627,626,30,P2-M15,P2,Bearing wear,0.893,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.639,True,Bearing wear,0.639
+WO-2700407,629,627,37,P3-M06,P3,Thermal/cooling,0.722,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.523,True,Bearing wear,0.563
+WO-2700408,629,627,99,P7-M04,P7,Thermal/cooling,0.542,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.658,True,Thermal/cooling,0.658
+WO-2700409,631,629,95,P6-M16,P6,Thermal/cooling,0.745,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.646,True,Thermal/cooling,0.646
+WO-2700410,631,630,11,P1-M12,P1,Thermal/cooling,0.88,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.549,True,Thermal/cooling,0.549
+WO-2700411,631,630,100,P7-M05,P7,Misalignment,0.956,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.834,True,Misalignment,0.834
+WO-2700412,631,630,110,P7-M15,P7,Thermal/cooling,0.984,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.564,True,Bearing wear,0.597
+WO-2700413,632,630,4,P1-M05,P1,Bearing wear,0.782,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.59,True,Bearing wear,0.59
+WO-2700414,633,631,90,P6-M11,P6,Bearing wear,0.519,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.614,True,Bearing wear,0.614
+WO-2700415,633,632,80,P6-M01,P6,Thermal/cooling,0.995,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.555,True,Thermal/cooling,0.555
+WO-2700416,634,632,22,P2-M07,P2,Misalignment,0.717,pull,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.481,True,Misalignment,0.481
+WO-2700417,634,632,57,P4-M10,P4,Thermal/cooling,0.713,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.576,True,Thermal/cooling,0.576
+WO-2700418,635,634,8,P1-M09,P1,Bearing wear,0.908,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.572,True,Bearing wear,0.572
+WO-2700419,636,634,88,P6-M09,P6,Bearing wear,0.794,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.559,True,Bearing wear,0.559
+WO-2700420,638,637,110,P7-M15,P7,Bearing wear,0.822,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.606,True,Bearing wear,0.606
+WO-2700421,639,637,37,P3-M06,P3,Bearing wear,0.788,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.572,True,Bearing wear,0.572
+WO-2700422,641,639,17,P2-M02,P2,Misalignment,0.599,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.49,True,Bearing wear,0.538
+WO-2700423,641,639,71,P5-M08,P5,Bearing wear,0.727,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.594,True,Bearing wear,0.594
+WO-2700424,642,641,32,P3-M01,P3,Lubrication/energy,0.804,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.597,True,Lubrication/energy,0.597
+WO-2700425,642,641,81,P6-M02,P6,Bearing wear,0.834,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.594,True,Bearing wear,0.594
+WO-2700426,644,643,100,P7-M05,P7,Lubrication/energy,0.953,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.591,True,Lubrication/energy,0.591
+WO-2700427,647,646,16,P2-M01,P2,Thermal/cooling,0.913,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.527,True,Thermal/cooling,0.527
+WO-2700428,648,646,127,P8-M16,P8,Bearing wear,0.748,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.518,True,Lubrication/energy,0.541
+WO-2700429,649,647,67,P5-M04,P5,Bearing wear,0.624,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.579,True,Lubrication/energy,0.65
+WO-2700430,649,648,123,P8-M12,P8,Bearing wear,0.908,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.533,True,Bearing wear,0.533
+WO-2700431,650,649,101,P7-M06,P7,Thermal/cooling,0.994,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.552,True,Thermal/cooling,0.552
+WO-2700432,652,651,119,P8-M08,P8,Thermal/cooling,0.859,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.59,True,Thermal/cooling,0.59
+WO-2700433,653,652,38,P3-M07,P3,Thermal/cooling,0.952,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.541,True,Lubrication/energy,0.561
+WO-2700434,654,652,113,P8-M02,P8,Thermal/cooling,0.792,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.526,True,Thermal/cooling,0.526
+WO-2700435,654,653,127,P8-M16,P8,Lubrication/energy,0.999,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.552,True,Lubrication/energy,0.552
+WO-2700436,655,653,17,P2-M02,P2,Bearing wear,0.797,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.549,True,Bearing wear,0.549
+WO-2700437,655,653,54,P4-M07,P4,Thermal/cooling,0.545,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.608,True,Lubrication/energy,0.618
+WO-2700438,655,654,64,P5-M01,P5,Lubrication/energy,0.876,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.587,True,Lubrication/energy,0.587
+WO-2700439,658,656,2,P1-M03,P1,Thermal/cooling,0.686,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.503,True,Bearing wear,0.508
+WO-2700440,658,656,5,P1-M06,P1,Thermal/cooling,0.797,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.596,True,Thermal/cooling,0.596
+WO-2700441,664,663,85,P6-M06,P6,Bearing wear,0.865,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.552,True,Bearing wear,0.552
+WO-2700442,665,664,18,P2-M03,P2,Lubrication/energy,0.807,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.548,True,Lubrication/energy,0.548
+WO-2700443,666,664,25,P2-M10,P2,Lubrication/energy,0.656,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.522,True,Lubrication/energy,0.522
+WO-2700444,666,664,62,P4-M15,P4,Lubrication/energy,0.574,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.519,True,Thermal/cooling,0.52
+WO-2700445,667,666,7,P1-M08,P1,Bearing wear,0.808,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.542,True,Bearing wear,0.542
+WO-2700446,667,666,107,P7-M12,P7,Bearing wear,0.841,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.611,True,Bearing wear,0.611
+WO-2700447,668,666,59,P4-M12,P4,Lubrication/energy,0.788,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.585,True,Lubrication/energy,0.585
+WO-2700448,668,667,38,P3-M07,P3,Bearing wear,0.851,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.546,True,Lubrication/energy,0.572
+WO-2700449,670,669,65,P5-M02,P5,Bearing wear,0.837,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.533,True,Lubrication/energy,0.652
+WO-2700450,673,672,28,P2-M13,P2,Bearing wear,0.848,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.512,True,Bearing wear,0.512
+WO-2700451,674,672,58,P4-M11,P4,Thermal/cooling,0.653,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.664,True,Thermal/cooling,0.664
+WO-2700452,675,674,59,P4-M12,P4,Thermal/cooling,0.994,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.574,True,Thermal/cooling,0.574
+WO-2700453,677,675,111,P7-M16,P7,Bearing wear,0.578,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.607,True,Bearing wear,0.607
+WO-2700454,677,676,14,P1-M15,P1,Misalignment,0.919,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.662,True,Misalignment,0.662
+WO-2700455,678,676,101,P7-M06,P7,Bearing wear,0.784,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.578,True,Bearing wear,0.578
+WO-2700456,679,677,95,P6-M16,P6,Bearing wear,0.55,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.536,True,Bearing wear,0.536
+WO-2700457,679,678,125,P8-M14,P8,Bearing wear,0.885,push,P2-planned,Replace spindle bearing set; re-preload and run-in,0.514,True,Bearing wear,0.514
+WO-2700458,680,678,48,P4-M01,P4,Bearing wear,0.714,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.577,True,Thermal/cooling,0.592
+WO-2700459,680,679,9,P1-M10,P1,Misalignment,0.801,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.75,True,Misalignment,0.75
+WO-2700460,681,679,0,P1-M01,P1,Bearing wear,0.792,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.602,True,Bearing wear,0.602
+WO-2700461,681,679,58,P4-M11,P4,Lubrication/energy,0.593,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.602,True,Lubrication/energy,0.602
+WO-2700462,681,680,4,P1-M05,P1,Thermal/cooling,0.829,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.624,True,Thermal/cooling,0.624
+WO-2700463,682,680,115,P8-M04,P8,Lubrication/energy,0.583,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.547,True,Lubrication/energy,0.547
+WO-2700464,683,682,15,P1-M16,P1,Thermal/cooling,0.853,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.471,True,Thermal/cooling,0.471
+WO-2700465,685,683,49,P4-M02,P4,Lubrication/energy,0.508,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.535,True,Lubrication/energy,0.535
+WO-2700466,685,684,34,P3-M03,P3,Thermal/cooling,0.822,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.524,True,Thermal/cooling,0.524
+WO-2700467,687,685,52,P4-M05,P4,Bearing wear,0.739,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.621,True,Bearing wear,0.621
+WO-2700468,687,686,9,P1-M10,P1,Bearing wear,1.0,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.598,True,Bearing wear,0.598
+WO-2700469,687,686,68,P5-M05,P5,Misalignment,0.865,push,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.591,True,Misalignment,0.591
+WO-2700470,688,687,77,P5-M14,P5,Lubrication/energy,0.923,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.591,True,Lubrication/energy,0.591
+WO-2700471,688,687,108,P7-M13,P7,Bearing wear,0.938,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.509,True,Bearing wear,0.509
+WO-2700472,690,688,20,P2-M05,P2,Bearing wear,0.628,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.55,True,Thermal/cooling,0.558
+WO-2700473,693,691,70,P5-M07,P5,Misalignment,0.788,pull,P2-planned,Laser re-alignment of spindle and axis; check mounts,0.288,False,Bearing wear,0.641
+WO-2700474,694,692,27,P2-M12,P2,Bearing wear,0.794,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.561,True,Lubrication/energy,0.582
+WO-2700475,694,692,99,P7-M04,P7,Lubrication/energy,0.544,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.562,True,Lubrication/energy,0.562
+WO-2700476,694,693,68,P5-M05,P5,Lubrication/energy,0.995,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.587,True,Lubrication/energy,0.587
+WO-2700477,694,693,103,P7-M08,P7,Thermal/cooling,0.92,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.503,True,Lubrication/energy,0.604
+WO-2700478,695,693,54,P4-M07,P4,Lubrication/energy,0.541,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.682,True,Lubrication/energy,0.682
+WO-2700479,695,694,12,P1-M13,P1,Bearing wear,0.936,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.538,True,Bearing wear,0.538
+WO-2700480,696,694,79,P5-M16,P5,Bearing wear,0.539,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.529,True,Bearing wear,0.529
+WO-2700481,696,695,121,P8-M10,P8,Misalignment,1.0,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.921,True,Misalignment,0.921
+WO-2700482,698,697,3,P1-M04,P1,Bearing wear,0.951,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.61,True,Bearing wear,0.61
+WO-2700483,699,698,62,P4-M15,P4,Thermal/cooling,0.818,push,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.553,True,Thermal/cooling,0.553
+WO-2700484,700,698,11,P1-M12,P1,Bearing wear,0.624,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.61,True,Bearing wear,0.61
+WO-2700485,700,699,2,P1-M03,P1,Bearing wear,0.965,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.642,True,Bearing wear,0.642
+WO-2700486,701,700,103,P7-M08,P7,Lubrication/energy,0.952,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.614,True,Lubrication/energy,0.614
+WO-2700487,702,701,109,P7-M14,P7,Thermal/cooling,0.946,push,P1-urgent,Flush coolant circuit; clean chiller heat exchanger,0.538,True,Thermal/cooling,0.538
+WO-2700488,703,701,98,P7-M03,P7,Thermal/cooling,0.564,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.621,True,Thermal/cooling,0.621
+WO-2700489,704,702,83,P6-M04,P6,Bearing wear,0.518,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.632,True,Bearing wear,0.632
+WO-2700490,706,704,126,P8-M15,P8,Lubrication/energy,0.583,pull,P3-review,"Restore lubrication: replace oil, clean lines, check pump",0.657,True,Lubrication/energy,0.657
+WO-2700491,713,712,8,P1-M09,P1,Lubrication/energy,0.922,push,P1-urgent,"Restore lubrication: replace oil, clean lines, check pump",0.633,True,Lubrication/energy,0.633
+WO-2700492,716,714,63,P4-M16,P4,Bearing wear,0.718,pull,P2-planned,Replace spindle bearing set; re-preload and run-in,0.615,True,Bearing wear,0.615
+WO-2700493,718,716,48,P4-M01,P4,Thermal/cooling,0.681,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.637,True,Thermal/cooling,0.637
+WO-2700494,719,717,26,P2-M11,P2,Thermal/cooling,0.796,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.573,True,Thermal/cooling,0.573
+WO-2700495,720,718,31,P2-M16,P2,Lubrication/energy,0.749,pull,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.56,True,Lubrication/energy,0.56
+WO-2700496,721,719,53,P4-M06,P4,Bearing wear,0.534,pull,P3-review,Replace spindle bearing set; re-preload and run-in,0.564,True,Bearing wear,0.564
+WO-2700497,721,719,107,P7-M12,P7,Thermal/cooling,0.554,pull,P3-review,Flush coolant circuit; clean chiller heat exchanger,0.561,True,Lubrication/energy,0.565
+WO-2700498,722,720,71,P5-M08,P5,Thermal/cooling,0.76,pull,P2-planned,Flush coolant circuit; clean chiller heat exchanger,0.705,True,Thermal/cooling,0.705
+WO-2700499,724,723,113,P8-M02,P8,Misalignment,1.0,push,P1-urgent,Laser re-alignment of spindle and axis; check mounts,0.825,True,Misalignment,0.825
+WO-2700500,726,724,33,P3-M02,P3,Misalignment,0.586,pull,P3-review,Laser re-alignment of spindle and axis; check mounts,0.554,True,Misalignment,0.554
+WO-2700501,728,727,97,P7-M02,P7,Bearing wear,0.909,push,P1-urgent,Replace spindle bearing set; re-preload and run-in,0.625,True,Bearing wear,0.625
+WO-2700502,729,728,48,P4-M01,P4,Lubrication/energy,0.814,push,P2-planned,"Restore lubrication: replace oil, clean lines, check pump",0.567,True,Lubrication/energy,0.567
