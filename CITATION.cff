@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "GCDT multi-plant case study: code and data for 'One Twin, Many Machines: A Global Collaborative Digital Twin for Cross-Plant Diagnosis, Set-Point Optimisation and Automated Maintenance Logging'"
+authors:
+  - family-names: Mannayee
+    given-names: Giriraj
+    affiliation: "School of Mechanical Engineering, Vellore Institute of Technology (VIT), Vellore, India"
+    email: m.giriraj@vit.ac.in
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+keywords: [digital twin, fleet intelligence, predictive maintenance, federated learning, set-point optimisation, Python]
